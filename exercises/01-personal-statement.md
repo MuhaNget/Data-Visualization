@@ -8,8 +8,6 @@
 - [x] I have read the fixed rules of the Learning Agreement.
 - [x] I have read the levels of use (Encouraged, Allowed, Restricted) for each phase: Find, Clean, Analyze, Visualize, Present.
 
-_I will tick these boxes after personally reviewing the relevant Learning Agreement materials._
-
 ## 2. The AI tools I plan to use
 
 | AI tool (and model) | Phase     | Task                                                                                                     | Level in the Learning Agreement |
@@ -22,7 +20,9 @@ _I will tick these boxes after personally reviewing the relevant Learning Agreem
 | ChatGPT (GPT-6)     | Analyze   | Obtain assistance with writing Python code for data analysis.                                            | Allowed                         |
 | ChatGPT (GPT-6)     | Visualize | Explore alternative chart types and receive feedback on completed visualisations.                        | Encouraged                      |
 | ChatGPT (GPT-6)     | Visualize | Obtain assistance with chart code, layout and presentation.                                              | Allowed                         |
-| ChatGPT (GPT-6)     | Present   | Improve the grammar, clarity and structure of my written explanations.                                   | Encouraged / Allowed            |
+| ChatGPT (GPT-6)     | Present   | Improve the grammar and clarity of my own written explanations while keeping the content mine.           | Encouraged                      |
+
+| ChatGPT (GPT-6) | Present | Obtain assistance with structuring or drafting written explanations, then review and verify every claim. | Allowed |
 
 I intend to use AI primarily as a learning and productivity assistant. I will independently verify the information, calculations, data transformations and visualisations produced with AI assistance. I will ensure that I understand and can explain every part of my work.
 
