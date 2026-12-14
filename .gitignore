@@ -1,3 +1,6 @@
+# Large raw datasets kept locally
+data/raw/regional_population_sdmx.csv
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
