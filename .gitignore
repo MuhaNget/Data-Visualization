@@ -3,6 +3,8 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+data/raw/regional_population_sdmx.csv
+
 # C extensions
 *.so
 
