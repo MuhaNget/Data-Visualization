@@ -1,0 +1,20 @@
+
+# Data manipulation and numerical computing
+pandas>=2.2,<4.0
+numpy>=1.26,<3.0
+
+# Data visualisation
+matplotlib>=3.8,<4.0
+
+# Geospatial data processing and mapping
+geopandas>=1.0,<2.0
+shapely>=2.0,<3.0
+pyproj>=3.6,<4.0
+pyogrio>=0.9,<1.0
+
+# Optional: interactive and enhanced visualisations
+plotly>=5.20,<7.0
+
+# Optional: notebook environment
+jupyterlab>=4.1,<5.0
+ipykernel>=6.29,<7.0
