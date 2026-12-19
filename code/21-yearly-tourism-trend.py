@@ -11,16 +11,18 @@ df = pd.read_csv(
 # Calculate average tourism intensity per year
 yearly_average = (
     df.groupby("year")["tourism_intensity"]
-    .mean()
+    .agg(
+        average_tourism_intensity="mean",
+        number_of_regions="count"
+    )
     .reset_index()
 )
-
 # Create line chart
 plt.figure(figsize=(12, 6))
 
 plt.plot(
     yearly_average["year"],
-    yearly_average["tourism_intensity"],
+    yearly_average["average_tourism_intensity"],
     marker="o",
     linewidth=2,
     markersize=7
